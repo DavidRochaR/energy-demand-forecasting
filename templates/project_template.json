@@ -1,0 +1,32 @@
+{
+  "project_name": "Example Solar PV Project",
+  "technology": "solar_pv",
+  "capacity_mw": 10,
+  "location": {
+    "province": "Alberta",
+    "latitude": 51.05,
+    "longitude": -114.07
+  },
+  "cost": {
+    "capex_per_kw": 1200,
+    "fixed_om_per_kw_yr": 15
+  },
+  "energy": {
+    "capacity_factor": 0.18,
+    "degradation_rate": 0.005
+  },
+  "financial": {
+    "discount_rate": 0.08,
+    "debt_ratio": 0.7,
+    "interest_rate": 0.05,
+    "electricity_price_mwh": 55,
+    "price_escalation": 0.02,
+    "tax_rate": 0.25,
+    "investment_tax_credit": 0.3
+  },
+  "carbon": {
+    "carbon_price": 80,
+    "price_escalation": 0.05,
+    "grid_emission_factor": 0.57
+  }
+}

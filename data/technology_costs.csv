@@ -1,0 +1,6 @@
+technology,capex,om,cf,life
+Solar PV,1100,15,0.16,25
+Wind Onshore,1400,35,0.33,25
+Wind Offshore,3500,80,0.42,25
+Geothermal,4500,100,0.9,30
+Biomass,3000,90,0.8,25
